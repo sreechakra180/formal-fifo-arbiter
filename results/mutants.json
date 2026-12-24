@@ -1,0 +1,52 @@
+{
+  "skid_overwritten_while_full": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "skid_output_not_held": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "sync_drops_rare_word": {
+    "formal": "FAIL",
+    "simulation": "PASS",
+    "expected": "caught"
+  },
+  "sync_full_one_early": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "async_full_wrong_gray_bits": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "async_write_when_full": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "async_empty_one_late": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "async_one_flop_synchronizer": {
+    "formal": "PASS",
+    "simulation": "PASS",
+    "expected": "invisible"
+  },
+  "arb_pointer_stays_on_winner": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  },
+  "arb_moves_without_accept": {
+    "formal": "FAIL",
+    "simulation": "FAIL",
+    "expected": "caught"
+  }
+}

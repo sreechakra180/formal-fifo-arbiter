@@ -1,0 +1,18 @@
+{
+  "axis_skid_buffer": {
+    "tests": 1,
+    "failed": 0
+  },
+  "sync_fifo": {
+    "tests": 1,
+    "failed": 0
+  },
+  "async_fifo": {
+    "tests": 4,
+    "failed": 0
+  },
+  "rr_arbiter": {
+    "tests": 1,
+    "failed": 0
+  }
+}

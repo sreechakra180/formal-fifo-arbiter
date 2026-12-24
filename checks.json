@@ -1,0 +1,6 @@
+[
+  {"name": "lint", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py lint"},
+  {"name": "formal", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py formal"},
+  {"name": "cocotb", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py cocotb"},
+  {"name": "mutants", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py mutants"}
+]

@@ -1,0 +1,44 @@
+[tasks]
+skid_prove   skid   prove
+skid_cover   skid   cover
+sync_prove   sync   prove
+sync_cover   sync   cover
+async_prove  async  prove
+async_bmc    async  bmc
+async_cover  async  cover
+arb_prove    arb    prove
+arb_cover    arb    cover
+[options]
+prove: mode prove
+bmc: mode bmc
+cover: mode cover
+skid: depth 12
+sync: depth 14
+arb: depth 10
+async: depth 20
+async_prove: depth 4
+async: multiclock on
+[engines]
+smtbmc z3
+[script]
+read -define FORMAL
+skid: read -formal axis_skid_buffer.sv
+skid: chparam -set W 4 axis_skid_buffer
+skid: prep -top axis_skid_buffer
+sync: read -formal sync_fifo.sv
+sync: chparam -set W 4 -set AW 2 sync_fifo
+sync: prep -top sync_fifo
+async: read -formal async_fifo.sv
+async: chparam -set W 2 -set AW 2 async_fifo
+async: prep -top async_fifo
+arb: read -formal rr_arbiter.sv
+arb: prep -top rr_arbiter
+[files]
+skid: rtl/axis_skid_buffer.sv
+sync: rtl/sync_fifo.sv
+async: rtl/async_fifo.sv
+arb: rtl/rr_arbiter.sv
+formal/skid_props.svh
+formal/sync_fifo_props.svh
+formal/async_fifo_props.svh
+formal/arbiter_props.svh
